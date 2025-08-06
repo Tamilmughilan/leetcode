@@ -1,0 +1,7 @@
+{
+    "terminal.integrated.sendKeybindingsToShell": false,
+    "files.associations": {
+        "*.wmls": "javascriptlite",
+        "ostream": "cpp"
+    }
+}

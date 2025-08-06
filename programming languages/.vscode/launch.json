@@ -1,0 +1,120 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "sm",
+            "request": "launch",
+            "mainClass": "stringManipulation.sm",
+            "projectName": "programming languages_e869f937"
+        },
+        {
+            "type": "java",
+            "name": "kadane",
+            "request": "launch",
+            "mainClass": "kadane.kadane",
+            "projectName": "programming languages_e869f937"
+        },
+        {
+            "type": "java",
+            "name": "waterTrap",
+            "request": "launch",
+            "mainClass": "waterTrap.waterTrap",
+            "projectName": "programming languages_e869f937"
+        },
+        {
+            "type": "java",
+            "name": "longest_substring",
+            "request": "launch",
+            "mainClass": "longestSubstring.longest_substring",
+            "projectName": "programming languages_e869f937"
+        },
+        {
+            "type": "java",
+            "name": "twosum",
+            "request": "launch",
+            "mainClass": "twosum.twosum",
+            "projectName": "programming languages_e869f937"
+        },
+        {
+            "type": "java",
+            "name": "BST",
+            "request": "launch",
+            "mainClass": "BST.BST",
+            "projectName": "programming languages_e869f937"
+        },
+        {
+            "type": "java",
+            "name": "MyQueue",
+            "request": "launch",
+            "mainClass": "queue.MyQueue",
+            "projectName": "programming languages_e869f937"
+        },
+        {
+            "type": "java",
+            "name": "MyStack",
+            "request": "launch",
+            "mainClass": "stack.MyStack",
+            "projectName": "programming languages_e869f937"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "polymorphism.Main",
+            "projectName": "programming languages_e869f937"
+        },
+        {
+            "type": "java",
+            "name": "Automobile",
+            "request": "launch",
+            "mainClass": "inheritance.Automobile",
+            "projectName": "programming languages_e869f937"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "OOPS.Main",
+            "projectName": "programming languages_e869f937"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "switch_cases.Main",
+            "projectName": "programming languages_e869f937"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "fncts.Main",
+            "projectName": "programming languages_e869f937"
+        },
+        {
+            "type": "java",
+            "name": "wlp",
+            "request": "launch",
+            "mainClass": "loops.wlp",
+            "projectName": "programming languages_e869f937"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "binary_search.Main",
+            "projectName": "programming languages_e869f937"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "data_types.Main",
+            "projectName": "programming languages_e869f937"
+        }
+    ]
+}
