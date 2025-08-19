@@ -1,0 +1,4 @@
+Better than array
+Real life 
+Collection of data
+Different from array because this can have different data types

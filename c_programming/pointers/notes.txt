@@ -1,0 +1,23 @@
+pointer are also variables that holds the address of another variable
+It purpose it is not to hold data
+we can access variable through its address and the data around it
+data are usually scattered'
+No data is stored alone
+directly access the variable in memory
+Always access series of data
+
+**What is diff between call by value and reference
+
+ call by reference - pointers 
+ when we add a song to playlist , the song in the playlist is the pointer
+ The thumbnail of videos and apps are pointers to the actual program
+
+In pointer arithmetic if a pointer moves to next
+it should not go from 2000 to 2001
+integer is 4 bytes so 2000 to 2004
+
+**Thats why we are creating datatype while declaring
+
+ptr = ptr + 4
+
+does not move to next 4 location but next 4 integers
